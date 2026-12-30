@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="SimulationTest" time="0.137" tests="29" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="26"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="sun.awt.enableExtraMouseButtons" value="true"/>
+    <property name="java.class.path" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/test-classes:/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/classes:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/jamesgersh/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/jamesgersh/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/jamesgersh/.m2/repository/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1.jar:/Users/jamesgersh/.m2/repository/junit/junit/4.10/junit-4.10.jar:/Users/jamesgersh/.m2/repository/org/hamcrest/hamcrest-core/1.1/hamcrest-core-1.1.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="26"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-26.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/surefire/surefirebooter-20261023155942559_3.jar /Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/surefire 2026-10-23T15-59-42_264-jvmRun1 surefire-20261023155942559_1tmp surefire_0-20261023155942559_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/test-classes:/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/classes:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.0/junit-jupiter-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/jamesgersh/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/Users/jamesgersh/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/Users/jamesgersh/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/Users/jamesgersh/.m2/repository/com/googlecode/json-simple/json-simple/1.1.1/json-simple-1.1.1.jar:/Users/jamesgersh/.m2/repository/junit/junit/4.10/junit-4.10.jar:/Users/jamesgersh/.m2/repository/org/hamcrest/hamcrest-core/1.1/hamcrest-core-1.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/jamesgersh"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-03-17"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-26.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D/target/surefire/surefirebooter-20261023155942559_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="26+35"/>
+    <property name="user.name" value="jamesgersh"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="12.7.6"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-26+35"/>
+    <property name="localRepository" value="/Users/jamesgersh/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/xj/fq4rtgwd0jd4jtpmksx30h700000gq/T/"/>
+    <property name="java.version" value="26"/>
+    <property name="user.dir" value="/Users/jamesgersh/Documents/projects/CellularAutomata-01/Automaton-2D"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/jamesgersh/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="26+35"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="70.0"/>
+  </properties>
+  <testcase name="testAddAgents_doesNotThrowWithValidGrid" classname="SimulationTest" time="0.008">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with Grid full of Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_throwsIllegalArgumentExceptionForNegativeSteps" classname="SimulationTest" time="0.004">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testConstructor_negativeGridSizeThrows" classname="SimulationTest" time="0.002"/>
+  <testcase name="testAddRandomAgents_throwsWhenAlreadyReady" classname="SimulationTest" time="0.007">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgents_stateIsReadyAfterCall" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with Grid full of Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddRandomAgents_throwsWhenInitializing" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_returnsNumberOfStepsExecuted" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgents_throwsForGridWithWrongSize" classname="SimulationTest" time="0.003">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with Grid full of Agents.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgent_gridSizeIsOneAfterFirstAdd" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_doesNotThrowWithValidArguments" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+]]></system-out>
+  </testcase>
+  <testcase name="testConstructor_zeroGridSizeThrows" classname="SimulationTest" time="0.002"/>
+  <testcase name="testAddAgents_throwsWhenAlreadyReady" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgent_stateRemainsInitializingUntilFull" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgents_throwsWhenInitializing" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddRandomAgents_stateIsReadyAfterCall" classname="SimulationTest" time="0.004">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_stateRemainsReadyAfterExecution" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+Rule rule110 fired Situation 0, setting Agent null state to: 0
+]]></system-out>
+  </testcase>
+  <testcase name="testAddRandomAgents_doesNotThrowInCreatedState" classname="SimulationTest" time="0.013">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testConstructor_gridSizeOfOne" classname="SimulationTest" time="0.007">
+    <system-out><![CDATA[Simulation test CREATED.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_throwsIllegalArgumentExceptionForZeroSteps" classname="SimulationTest" time="0.004">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testConstructor_initialStateIsCreated" classname="SimulationTest" time="0.0">
+    <system-out><![CDATA[Simulation test CREATED.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_throwsIllegalArgumentExceptionForOneStep" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddRandomAgents_fillsGridToCapacity" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddRandomAgents_agentsHaveValidStates" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING with random Agents.
+8 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgent_gridSizeIncrementsWithEachAdd" classname="SimulationTest" time="0.001">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+]]></system-out>
+  </testcase>
+  <testcase name="testStateEnum_valuesExist" classname="SimulationTest" time="0.001"/>
+  <testcase name="testConstructor_validGridSize" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgent_stateChangesToReadyWhenFull" classname="SimulationTest" time="0.003">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+4 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+  <testcase name="testExecute_throwsIllegalStateExceptionWhenNotReady" classname="SimulationTest" time="0.002">
+    <system-out><![CDATA[Simulation test CREATED.
+]]></system-out>
+  </testcase>
+  <testcase name="testAddAgent_throwsWhenNotInInitializingState" classname="SimulationTest" time="0.003">
+    <system-out><![CDATA[Simulation test CREATED.
+Simulation testINITIALIZING. Adding first Agent.
+2 Agents added to Simulation. Simulation READY.
+]]></system-out>
+  </testcase>
+</testsuite>
