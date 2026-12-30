@@ -1,0 +1,2 @@
+This repository contains a collection of projects that implement Cellular Automata. A cellular automaton is a grid-based computation model where each cell holds a state and updates in discrete steps accoring to a fixed rule base on its neighbors. Stanislaw Ulam and John von Neumann invented cellular automata in the 1940s.
+Several of these projects are based on work in 'Complex Adaptive Systems', by John Miller and Scott Page.
